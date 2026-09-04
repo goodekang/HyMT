@@ -1,0 +1,49 @@
+model:
+  name: hymt
+  backbone: clip
+  clip_id: openai/clip-vit-large-patch14
+  lora_rank: 8
+  lora_last_blocks: 6
+  adapt_clip: true
+  use_handcrafted: true
+  use_aux_heads: true
+  gated_fusion: true
+  local_files_only: true
+  pretrained: true
+
+data:
+  manifest: data/manifests/discovery.csv
+  scaler_path: data/processed/feature_scaler.json
+  image_size: 224
+  normalize: clip
+  assign_splits: true
+  split_seed: 42
+  train_fraction: 1.0
+
+train:
+  seed: 42
+  device: auto
+  batch_size: 32
+  num_workers: 4
+  max_epochs: 40
+  patience: 8
+  amp: true
+
+optim:
+  adapter_lr: 2.0e-5
+  head_lr: 1.0e-4
+  weight_decay: 0.01
+
+loss:
+  aux_weight: 0.5
+  weight_by_consistency: true
+  appeal_as_mse: false
+
+output:
+  dir: runs
+  name: hymt
+
+features:
+  segformer: true
+  sam: true
+  long_side: 512

@@ -1,0 +1,8 @@
+_base_: ../default.yaml
+
+model:
+  name: laion_aes
+  head_path: checkpoints/laion_aes_v2.pth
+
+output:
+  name: laion_aes

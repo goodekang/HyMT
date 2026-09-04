@@ -1,0 +1,7 @@
+_base_: ../default.yaml
+
+model:
+  name: qalign
+
+output:
+  name: qalign

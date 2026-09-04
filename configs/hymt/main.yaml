@@ -1,0 +1,7 @@
+_base_: ../default.yaml
+
+model:
+  name: hymt
+
+output:
+  name: hymt

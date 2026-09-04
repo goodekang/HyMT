@@ -1,0 +1,7 @@
+_base_: ../baselines/resnet50.yaml
+
+data:
+  train_fraction: 0.50
+
+output:
+  name: resnet50_frac50

@@ -1,0 +1,17 @@
+_base_: ../default.yaml
+
+model:
+  name: nima
+  pretrained: true
+  ava_checkpoint: checkpoints/nima_ava.pth
+
+data:
+  image_size: 299
+  normalize: imagenet
+
+loss:
+  aux_weight: 0.0
+  appeal_as_mse: false
+
+output:
+  name: nima

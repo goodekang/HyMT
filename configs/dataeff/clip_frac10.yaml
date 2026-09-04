@@ -1,0 +1,7 @@
+_base_: ../baselines/clip_mlp.yaml
+
+data:
+  train_fraction: 0.10
+
+output:
+  name: clip_mlp_frac10

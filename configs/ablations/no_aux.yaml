@@ -1,0 +1,11 @@
+_base_: ../default.yaml
+
+model:
+  name: hymt
+  use_aux_heads: false
+
+loss:
+  aux_weight: 0.0
+
+output:
+  name: hymt_no_aux

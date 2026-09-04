@@ -1,0 +1,19 @@
+_base_: ../default.yaml
+
+model:
+  name: resnet50
+  pretrained: true
+
+data:
+  image_size: 224
+  normalize: imagenet
+
+optim:
+  head_lr: 1.0e-4
+
+loss:
+  aux_weight: 0.0
+  appeal_as_mse: true
+
+output:
+  name: resnet50

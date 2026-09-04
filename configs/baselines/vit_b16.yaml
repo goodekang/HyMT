@@ -1,0 +1,16 @@
+_base_: ../default.yaml
+
+model:
+  name: vit_b16
+  pretrained: true
+
+data:
+  image_size: 224
+  normalize: imagenet
+
+loss:
+  aux_weight: 0.0
+  appeal_as_mse: true
+
+output:
+  name: vit_b16

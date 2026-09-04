@@ -1,0 +1,12 @@
+_base_: ../default.yaml
+
+model:
+  name: clip_mlp
+  adapt_clip: false
+
+loss:
+  aux_weight: 0.0
+  appeal_as_mse: true
+
+output:
+  name: clip_mlp

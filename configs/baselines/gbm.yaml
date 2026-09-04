@@ -1,0 +1,7 @@
+_base_: ../default.yaml
+
+model:
+  name: gbm
+
+output:
+  name: gbm

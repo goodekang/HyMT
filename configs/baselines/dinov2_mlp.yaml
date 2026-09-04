@@ -1,0 +1,16 @@
+_base_: ../default.yaml
+
+model:
+  name: dinov2_mlp
+  backbone: dinov2
+
+data:
+  image_size: 224
+  normalize: imagenet
+
+loss:
+  aux_weight: 0.0
+  appeal_as_mse: true
+
+output:
+  name: dinov2_mlp

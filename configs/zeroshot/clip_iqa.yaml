@@ -1,0 +1,7 @@
+_base_: ../default.yaml
+
+model:
+  name: clip_iqa
+
+output:
+  name: clip_iqa

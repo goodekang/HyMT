@@ -1,0 +1,15 @@
+_base_: ../default.yaml
+
+model:
+  name: hymt
+  backbone: dinov2
+  adapt_clip: true
+  lora_rank: 8
+  lora_last_blocks: 6
+
+data:
+  image_size: 224
+  normalize: imagenet
+
+output:
+  name: hymt_dinov2

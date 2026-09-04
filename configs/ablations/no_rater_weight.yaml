@@ -1,0 +1,10 @@
+_base_: ../default.yaml
+
+model:
+  name: hymt
+
+loss:
+  weight_by_consistency: false
+
+output:
+  name: hymt_no_rater_weight

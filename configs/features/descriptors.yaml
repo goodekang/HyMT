@@ -1,0 +1,7 @@
+_base_: ../default.yaml
+
+features:
+  segformer: true
+  sam: true
+  sam_checkpoint: null
+  long_side: 512
